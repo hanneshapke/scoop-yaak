@@ -1,13 +1,13 @@
 {
-    "version": "0.2.3",
+    "version": "0.2.4",
     "description": "Translate natural language to bash commands using any OpenAI-compatible LLM",
     "homepage": "https://github.com/hanneshapke/yaak",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-  "url": "https://github.com/hanneshapke/yaak/releases/download/v0.2.3/yaak-v0.2.3-x86_64-pc-windows-msvc.zip",
-  "hash": "df2969822ce8bd6b074b278ee4bc68a76fa49fc5b670e51aabb613e32f88d86d",
-  "extract_dir": "yaak-v0.2.3-x86_64-pc-windows-msvc"
+  "url": "https://github.com/hanneshapke/yaak/releases/download/v0.2.4/yaak-v0.2.4-x86_64-pc-windows-msvc.zip",
+  "hash": "7bc9075567b11bb68fa529d9e03540384c94f42ec5b2f0b639d648778c43ce08",
+  "extract_dir": "yaak-v0.2.4-x86_64-pc-windows-msvc"
         }
     },
     "bin": "yaak.exe",
